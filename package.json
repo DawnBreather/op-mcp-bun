@@ -1,0 +1,32 @@
+{
+  "name": "op-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for 1Password CLI",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "build": "bun build src/index.ts --outdir dist --target node",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "test:auth": "bun test tests/auth.test.ts",
+    "test:account": "bun test tests/account.test.ts",
+    "test:vault": "bun test tests/vault.test.ts",
+    "test:item": "bun test tests/item.test.ts",
+    "test:document": "bun test tests/document.test.ts",
+    "test:user": "bun test tests/user.test.ts",
+    "test:group": "bun test tests/group.test.ts",
+    "test:connect": "bun test tests/connect.test.ts",
+    "test:service": "bun test tests/service.test.ts",
+    "test:events": "bun test tests/events.test.ts",
+    "test:secrets": "bun test tests/secrets.test.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.0.0"
+  }
+}
